@@ -1,5 +1,7 @@
 # Chunky Fish
 
+![Chunky Fish screenshot](screenshot.png)
+
 A chubby-fish take on the classic tap-to-flap arcade game. Single HTML file, no dependencies.
 
 ## Play
