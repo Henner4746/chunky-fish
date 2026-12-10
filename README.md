@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="screenshot.png" alt="Chunky Fish gameplay" width="300">
+  <img src="screenshot.png" alt="Chunky Fish gameplay" width="200">
 </p>
 
 A chubby-fish take on the classic tap-to-flap arcade game. Flap through the pipes, keep your chunky fish alive, and chase your best score.
@@ -26,12 +26,12 @@ Open `index.html` in any modern browser. Nothing to install.
 
 ## Features
 
-- 🐟 A thick, expressive fish with a wiggling, dripping mouth
-- ⏱️ Fixed 60 Hz physics, so the game plays the same on 60, 120 and 144 Hz screens and on phones
-- 📱 Responsive canvas that scales to any screen size
-- 🏆 Best score saved in the browser (localStorage)
-- 💥 Screen shake and feather and splash particles
-- 🧩 One file, no build step, no dependencies
+- A thick, expressive fish with a wiggling, dripping mouth
+- Fixed 60 Hz physics, so the game plays the same on 60, 120 and 144 Hz screens and on phones
+- Responsive canvas that scales to any screen size
+- Best score saved in the browser (localStorage)
+- Screen shake and feather and splash particles
+- One file, no build step, no dependencies
 
 ## Tuning
 
