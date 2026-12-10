@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4ec0ca"/>
+      <stop offset="1" stop-color="#a6e8ef"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="240" rx="16" fill="url(#sky)"/>
+  <path d="M0 200 Q100 150 200 200 T400 200 T600 200 T800 200 V240 H0 Z" fill="#7ccf6b"/>
+  <rect y="212" width="800" height="28" fill="#7ec850"/>
+  <g fill="#fff" opacity="0.8">
+    <circle cx="90" cy="55" r="16"/><circle cx="112" cy="46" r="20"/><circle cx="138" cy="58" r="15"/>
+    <circle cx="660" cy="40" r="14"/><circle cx="684" cy="32" r="18"/><circle cx="708" cy="42" r="13"/>
+  </g>
+  <g transform="translate(400 118) scale(1.5)">
+    <ellipse cx="0" cy="0" rx="40" ry="31" fill="#ffd166" stroke="#3b2a10" stroke-width="2.5"/>
+    <ellipse cx="-2" cy="10" rx="26" ry="16" fill="#fff3c4"/>
+    <ellipse cx="-14" cy="6" rx="15" ry="10" fill="#f4a261" stroke="#3b2a10" stroke-width="2.5" transform="rotate(-17 -14 6)"/>
+    <circle cx="18" cy="-10" r="12" fill="#fff" stroke="#3b2a10" stroke-width="2.5"/>
+    <circle cx="21" cy="-10" r="5.5" fill="#111"/>
+    <ellipse cx="32" cy="8" rx="10" ry="6" fill="#c1121f" stroke="#3b2a10" stroke-width="2.5"/>
+    <path d="M26 -7 L42 -1 L26 4 Z" fill="#ef476f" stroke="#3b2a10" stroke-width="2.5"/>
+  </g>
+  <text x="400" y="62" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="44" fill="#ffd166" stroke="#3b2a10" stroke-width="8" paint-order="stroke">CHUNKY FISH</text>
+</svg>
