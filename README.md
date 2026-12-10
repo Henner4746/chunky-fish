@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <img alt="Single file" src="https://img.shields.io/badge/single%20file-HTML-ffd166?style=for-the-badge&labelColor=3b2a10">
-  <img alt="No dependencies" src="https://img.shields.io/badge/dependencies-0-4ec0ca?style=for-the-badge&labelColor=3b2a10">
-  <img alt="Canvas" src="https://img.shields.io/badge/canvas-2D-ef476f?style=for-the-badge&labelColor=3b2a10">
+  <a href="https://henner4746.github.io/chunky-fish/"><img alt="Play in browser" src="https://img.shields.io/badge/play%20in%20browser-ffd166?style=for-the-badge&labelColor=3b2a10"></a>
+  <img alt="Single file" src="https://img.shields.io/badge/single%20file-HTML-4ec0ca?style=for-the-badge&labelColor=3b2a10">
+  <img alt="No dependencies" src="https://img.shields.io/badge/dependencies-0-ef476f?style=for-the-badge&labelColor=3b2a10">
 </p>
 
 <p align="center">
@@ -14,9 +14,11 @@
 
 A chubby-fish take on the classic tap-to-flap arcade game. Flap through the pipes, keep your chunky fish alive, and chase your best score.
 
+**Play it now:** https://henner4746.github.io/chunky-fish/
+
 ## Play
 
-Open `index.html` in any modern browser. Nothing to install.
+Open the link above, or open `index.html` locally. Nothing to install.
 
 | Input | Action |
 | --- | --- |
